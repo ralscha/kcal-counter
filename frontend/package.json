@@ -25,7 +25,7 @@
     "@angular/platform-browser": "22.3.0",
     "@angular/router": "22.3.0",
     "@angular/service-worker": "22.3.0",
-    "daisyui": "5.8.2",
+    "daisyui": "5.8.3",
     "dexie": "4.4.7",
     "rxjs": "7.8.2",
     "tailwindcss": "4.3.5",
@@ -38,18 +38,18 @@
     "@angular/compiler-cli": "22.3.0",
     "@eslint/js": "10.0.1",
     "@tailwindcss/postcss": "4.3.5",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "angular-eslint": "22.8.0",
     "bread-compressor-cli": "4.1.1",
-    "eslint": "10.15.0",
+    "eslint": "10.16.0",
     "fake-indexeddb": "6.2.8",
     "jsdom": "31.0.1",
     "png-to-ico": "3.0.2",
-    "postcss": "8.5.33",
+    "postcss": "8.5.34",
     "prettier": "3.10.1",
     "sharp": "0.35.5",
     "typescript": "6.0.3",
     "typescript-eslint": "8.74.0",
-    "vitest": "5.1.1"
+    "vitest": "5.1.2"
   }
 }
